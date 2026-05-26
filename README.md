@@ -1,4 +1,4 @@
-# beyblade1<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
@@ -378,7 +378,7 @@
             <input type="file" accept="image/*" onchange="previewImage(event, 'part-conf1-chip')">
             <label>配置 1 - Performance Tip (去背圖):</label>
             <input type="file" accept="image/*" onchange="previewImage(event, 'part-conf1-tip')">
-        </label>
+        </div>
 
         <div class="file-upload-wrapper">
             <label>配置 2 - Armor Layer (去背圖):</label>
